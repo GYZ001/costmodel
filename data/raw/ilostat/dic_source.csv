@@ -883,6 +883,7 @@ BX:13407,HS - European Health and Social Integration Survey,DNK
 BX:15949,HS - Cultural Habits Survey,DNK
 AA:1079,PC - Population Census,DNK
 DA:1080,ES - Monthly Survey of industrial employment and labour costs,DNK
+FK:17312,ADM-EBR - Statistics Denmark,DNK
 DA:819,ES - Structure of Earnings Survey,DNK
 XA:17029,ILO - Estimates,DNK
 FF:1082,ADM-LIR - Labour Inspectorate Records,DNK
@@ -895,6 +896,7 @@ FX:5864,ADM - Insurance Records,DNK
 FX:3108,ADM - Register-based Labour Force Statistics,DNK
 FX:3234,ADM - Register of reported Accidents at Work,DNK
 GA:2352,CPS - Consumer Price Survey,DNK
+FX:17311,ADM - Payroll and time registration systems,DNK
 XA:6449,ILO - Social Security Inquiry Database,DNK
 XA:2181,ILO - Modelled Estimates,DNK
 XA:16804,ILO - ILO Employment Policy Gateway,DNK
@@ -2024,6 +2026,7 @@ XA:16172,ILO - Calculations based on information from ILO textual sources,MAR
 XA:16756,ILO - ILO Employment Policy Gateway,MAR
 XX:16292,OS - International Monetary Fund,MAR
 XX:16466,OS - World Bank ICP,MAR
+FF:17316,ADM-LIR - Directorate of Labour,MCO
 AA:1389,PC - Population Census,MCO
 FX:7390,ADM - Social Insurance Funds,MCO
 XA:16716,ILO - Social Security Inquiry Database,MCO
@@ -2074,6 +2077,7 @@ XA:6524,ILO - Social Security Inquiry Database,MDV
 XA:1928,ILO - Modelled Estimates,MDV
 XA:15821,ILO - Calculations based on information from ILO textual sources,MDV
 FX:16190,ADM - Civil Service Commission,MDV
+FB:17310,ADM-EOR - Office of the Director General of Workplace Safety and Health,MDV
 XA:16971,ILO - ILO Employment Policy Gateway,MDV
 XX:16353,OS - World Bank ICP,MDV
 XX:16474,OS - International Monetary Fund,MDV
@@ -2436,6 +2440,7 @@ FI:1508,ADM-RWO - Records of Employers and Workers' Organizations,NOR
 FX:15717,"ADM - A-scheme, Labour and Welfare Administration",NOR
 FX:639,ADM - Records of associations of wage earners and employers' associations,NOR
 FX:15655,"ADM - Labour and Welfare Administration, National Statistical Office and Tax Administration",NOR
+EA:17315,OE - Official estimates compiled by Statistics Norway,NOR
 EA:8344,OE - Combination of different Sources,NOR
 EA:15651,OE - Employment among immigrants,NOR
 GA:288,CPS - Consumer Price Survey,NOR

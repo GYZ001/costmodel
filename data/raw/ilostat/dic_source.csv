@@ -48,6 +48,7 @@ DA:846,ES - Other Establishment Survey,ALB
 XA:16986,ILO - Estimates,ALB
 DA:15729,ES - Structure of Earnings Survey,ALB
 FA:13364,ADM-IR - General Directorate of Taxation,ALB
+FF:17322,ADM-LIR - Annual report of SLISS,ALB
 FB:848,ADM-EOR - Registered Unemployment,ALB
 FA:17295,ADM-IR - Instituti i Sigurimeve Shoqerore,ALB
 FX:7131,ADM - Administrative records and related sources,ALB
@@ -1684,6 +1685,7 @@ BA:632,LFS - Sample Survey of Employment,KAZ
 AA:7007,PC - Population Census,KAZ
 DA:1306,ES - Labour Reports on the number of Workers and remuneration,KAZ
 FB:1309,ADM-EOR - Registered Unemployment Records,KAZ
+DA:17317,ES - Statistical form 7-TPZ -Occupational Injuries and Occupational Diseases,KAZ
 FF:1310,ADM-LIR - Labour Inspectorate Records,KAZ
 FK:613,ADM-EBR - Businesses and Organizations register,KAZ
 FX:12980,"ADM - Administrative Records of arrival and departure, Ministry of Internal Affairs",KAZ
@@ -2038,6 +2040,8 @@ DA:1390,"ES - Survey on Employment, Remuneration and Hours of Work",MDA
 DA:15721,ES - Survey on Accidents at Work,MDA
 DA:15719,ES - Work Security and Health Survey,MDA
 DA:15720,ES - Labour protection Survey,MDA
+EB:17318,Other - Survey on earnings and labour cost,MDA
+DA:17319,ES - Survey on earnings and labour cost,MDA
 FF:577,ADM-LIR - Labour Inspectorate Records,MDA
 FI:638,ADM-RWO - Trade unions records,MDA
 FX:3349,ADM - Labour legislation,MDA

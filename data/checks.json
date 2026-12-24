@@ -1,12 +1,12 @@
 [
  {
-  "id": "build",
+  "id": "sources",
   "status": "fail",
   "detail": {
    "k": "c.list",
    "p": {
     "items": [
-     "ValueError: not enough values to unpack (expected 2, got 1)"
+     "worldbank food prices for nutrition: ValueError: conflicting values for ('cohd_total', 'AIA', '2025'): 11.87 (worldbank/fpn_CoHD_LCU) vs 11.75 (worldbank/fpn_CoHD_LCU)"
     ]
    }
   }
